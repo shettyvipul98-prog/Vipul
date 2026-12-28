@@ -14,7 +14,7 @@ A portfolio you ride through: scroll to follow a motorcycle through a pink city 
 ## Contact
 
 - Email: shettyvipul98@gmail.com
-- [LinkedIn](https://www.linkedin.com/in/vipul-shetty-1838813a6)
+- [LinkedIn](https://www.linkedin.com/in/vipul-shetty-70990a261)
 
 ## About the files
 
